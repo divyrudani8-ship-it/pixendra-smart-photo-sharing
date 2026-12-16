@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env
+.env.local
+.env*.local
+storage_vault/
+ai-service/.venv/
+ai-service/models/
+ai-service/__pycache__/
+ai-service/.pytest_cache/
+.DS_Store
+tsconfig.tsbuildinfo
+*.tsbuildinfo
